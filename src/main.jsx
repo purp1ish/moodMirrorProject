@@ -24,15 +24,204 @@ const moodLabels = {
 };
 
 const swatches = {
-  springLight: ['#ffe8c7', '#ffd5bd', '#f6a6a4', '#fff4d8', '#98c99d'],
-  springBright: ['#ffba32', '#ff6f61', '#ff4f8b', '#34b67a', '#fff7cf'],
-  summerLight: ['#e6efff', '#f5dcea', '#c9d7f0', '#d8c7e8', '#ffffff'],
-  summerMute: ['#c9b8c0', '#a9b4bd', '#d8cfc8', '#8d8f9a', '#6f7988'],
-  autumnMute: ['#c7a27a', '#9f7558', '#b58b65', '#7f8a63', '#e1d2b2'],
-  autumnDeep: ['#5a2f24', '#743f2b', '#2f261f', '#6f1f28', '#b0783f'],
-  winterBright: ['#f60049', '#0047ff', '#00a5b8', '#ffffff', '#101114'],
-  winterDeep: ['#17151c', '#34214a', '#7d1034', '#0a3f57', '#f2f0f4'],
-  winterPale: ['#f5f6ff', '#dbe8ff', '#f1dff2', '#c9d2e9', '#ffffff'],
+  springLight: [
+    '#fff7dc',
+    '#ffe8c7',
+    '#ffd8b8',
+    '#ffc7ad',
+    '#f9aaa1',
+    '#f6c6c8',
+    '#f7d78b',
+    '#ffe16f',
+    '#bfe6ae',
+    '#98c99d',
+    '#a7ddd3',
+    '#8fc7e8',
+    '#fff1b8',
+    '#ffd1da',
+    '#ffb7c5',
+    '#ffc98b',
+    '#dff0a7',
+    '#c8e8be',
+    '#b8e0f2',
+    '#f7f0e4',
+  ],
+  springBright: [
+    '#fff7cf',
+    '#ffd447',
+    '#ffba32',
+    '#ff8a3d',
+    '#ff6f61',
+    '#ff4f8b',
+    '#f22f5c',
+    '#34b67a',
+    '#00a884',
+    '#20b9c9',
+    '#3b82f6',
+    '#ffffff',
+    '#ffef5c',
+    '#ff9f1c',
+    '#ff477e',
+    '#ff3366',
+    '#7bdc3a',
+    '#00c76f',
+    '#11d3d3',
+    '#2f5cff',
+  ],
+  summerLight: [
+    '#ffffff',
+    '#f5f6ff',
+    '#e6efff',
+    '#dbe8ff',
+    '#c9d7f0',
+    '#f5dcea',
+    '#efcfe0',
+    '#d8c7e8',
+    '#c8d9e8',
+    '#dceeea',
+    '#d7d8e6',
+    '#b8c5dc',
+    '#f9edf6',
+    '#f2d8e8',
+    '#e3d7f2',
+    '#cfe4ff',
+    '#c7e6f1',
+    '#d7efe7',
+    '#e8e7f2',
+    '#ccd6ea',
+  ],
+  summerMute: [
+    '#efe8e4',
+    '#d8cfc8',
+    '#c9b8c0',
+    '#b999a6',
+    '#a98999',
+    '#a9b4bd',
+    '#93a2ad',
+    '#8d8f9a',
+    '#879c9a',
+    '#a9afa2',
+    '#7a8596',
+    '#6f7988',
+    '#e5d8d5',
+    '#d2bfc7',
+    '#bd9ead',
+    '#9f8fa3',
+    '#8fa0ac',
+    '#7d9396',
+    '#9aa08f',
+    '#5f6978',
+  ],
+  autumnMute: [
+    '#eadcc0',
+    '#e1d2b2',
+    '#c7a27a',
+    '#b58b65',
+    '#9f7558',
+    '#b77b4e',
+    '#9b5f3f',
+    '#8d5939',
+    '#7f8a63',
+    '#6f7750',
+    '#a88b3f',
+    '#7b6b55',
+    '#d8bd8a',
+    '#c9915f',
+    '#a96c45',
+    '#91583a',
+    '#b07a35',
+    '#8d7d3f',
+    '#69784a',
+    '#6a5b49',
+  ],
+  autumnDeep: [
+    '#f1dcc0',
+    '#b0783f',
+    '#9b5a2e',
+    '#743f2b',
+    '#5a2f24',
+    '#6f1f28',
+    '#862d32',
+    '#4f2b2d',
+    '#4d4a2b',
+    '#39422d',
+    '#2f261f',
+    '#1f1b17',
+    '#c18a4a',
+    '#8f4728',
+    '#6b3625',
+    '#4a241d',
+    '#7c1f2d',
+    '#5e2f40',
+    '#313b27',
+    '#191614',
+  ],
+  winterBright: [
+    '#ffffff',
+    '#f2f0f4',
+    '#101114',
+    '#f60049',
+    '#ff174f',
+    '#ff2aa1',
+    '#7c3cff',
+    '#0047ff',
+    '#006eff',
+    '#00a5b8',
+    '#00c2a8',
+    '#ffe500',
+    '#ff005d',
+    '#d600ff',
+    '#5f00ff',
+    '#001eff',
+    '#00e0ff',
+    '#00ff8a',
+    '#b7ff00',
+    '#ff2d2d',
+  ],
+  winterDeep: [
+    '#f2f0f4',
+    '#d9e2f3',
+    '#17151c',
+    '#24212b',
+    '#34214a',
+    '#4e245c',
+    '#7d1034',
+    '#5b0f2d',
+    '#0a3f57',
+    '#0d5361',
+    '#17372e',
+    '#111827',
+    '#efeaf6',
+    '#4b174f',
+    '#66153d',
+    '#8a1438',
+    '#1f2a44',
+    '#123a4f',
+    '#0f2e38',
+    '#090a0f',
+  ],
+  winterPale: [
+    '#ffffff',
+    '#f8fbff',
+    '#f5f6ff',
+    '#edf4ff',
+    '#dbe8ff',
+    '#dce9f5',
+    '#f1dff2',
+    '#ead9ef',
+    '#e5eef4',
+    '#d8e6f0',
+    '#c9d2e9',
+    '#cfd5e6',
+    '#fbf7ff',
+    '#f4e9fb',
+    '#efdff8',
+    '#e6f2ff',
+    '#d6ecff',
+    '#e8f7f7',
+    '#edf0fa',
+    '#dfe3f1',
+  ],
 };
 
 const recommendationMap = {
@@ -111,45 +300,164 @@ function getPixelMetrics(r, g, b) {
   const brightness = (r + g + b) / 3;
   const saturation = max === 0 ? 0 : (max - min) / max;
   const temperature = r + g * 0.35 - b * 1.15;
+  const hue =
+    max === min
+      ? 0
+      : max === r
+        ? ((g - b) / (max - min) + (g < b ? 6 : 0)) * 60
+        : max === g
+          ? ((b - r) / (max - min) + 2) * 60
+          : ((r - g) / (max - min) + 4) * 60;
 
-  return { brightness, saturation, temperature };
+  return { brightness, saturation, temperature, hue };
 }
 
-function isFaceRegion(x, y) {
+function linearizeColor(value) {
+  return value <= 0.04045 ? value / 12.92 : Math.pow((value + 0.055) / 1.055, 2.4);
+}
+
+function labPivot(value) {
+  return value > 0.008856 ? Math.cbrt(value) : 7.787 * value + 16 / 116;
+}
+
+function rgbToLab(r, g, b) {
+  const red = linearizeColor(r);
+  const green = linearizeColor(g);
+  const blue = linearizeColor(b);
+  const x = (red * 0.4124 + green * 0.3576 + blue * 0.1805) / 0.95047;
+  const y = (red * 0.2126 + green * 0.7152 + blue * 0.0722) / 1;
+  const z = (red * 0.0193 + green * 0.1192 + blue * 0.9505) / 1.08883;
+  const fx = labPivot(x);
+  const fy = labPivot(y);
+  const fz = labPivot(z);
+
+  return {
+    l: 116 * fy - 16,
+    a: 500 * (fx - fy),
+    b: 200 * (fy - fz),
+  };
+}
+
+const fallbackFaceBox = {
+  x: 0.23,
+  y: 0.08,
+  width: 0.54,
+  height: 0.68,
+  source: 'fallback',
+};
+
+async function detectFaceBox(image) {
+  if ('FaceDetector' in window) {
+    try {
+      const detector = new window.FaceDetector({ fastMode: true, maxDetectedFaces: 1 });
+      const faces = await detector.detect(image);
+      const face = faces
+        .map((item) => item.boundingBox)
+        .sort((first, second) => second.width * second.height - first.width * first.height)[0];
+
+      if (face) {
+        return {
+          x: clamp(face.x / image.naturalWidth, 0, 1),
+          y: clamp(face.y / image.naturalHeight, 0, 1),
+          width: clamp(face.width / image.naturalWidth, 0.12, 1),
+          height: clamp(face.height / image.naturalHeight, 0.12, 1),
+          source: 'face-detector',
+        };
+      }
+    } catch {
+      return fallbackFaceBox;
+    }
+  }
+
+  return fallbackFaceBox;
+}
+
+function getRelativeFacePoint(x, y, faceBox) {
+  return {
+    x: (x - faceBox.x) / faceBox.width,
+    y: (y - faceBox.y) / faceBox.height,
+  };
+}
+
+function isFaceRegion(x, y, faceBox) {
+  const point = getRelativeFacePoint(x, y, faceBox);
   const centerX = 0.5;
-  const centerY = 0.38;
-  const radiusX = 0.27;
-  const radiusY = 0.34;
+  const centerY = 0.52;
+  const radiusX = 0.42;
+  const radiusY = 0.47;
 
   return (
-    Math.pow((x - centerX) / radiusX, 2) + Math.pow((y - centerY) / radiusY, 2) <= 1
+    point.x >= 0 &&
+    point.x <= 1 &&
+    point.y >= 0 &&
+    point.y <= 1 &&
+    Math.pow((point.x - centerX) / radiusX, 2) + Math.pow((point.y - centerY) / radiusY, 2) <= 1
   );
 }
 
-function isCheekRegion(x, y) {
-  const leftCheek =
-    Math.pow((x - 0.38) / 0.13, 2) + Math.pow((y - 0.48) / 0.12, 2) <= 1;
-  const rightCheek =
-    Math.pow((x - 0.62) / 0.13, 2) + Math.pow((y - 0.48) / 0.12, 2) <= 1;
-  return leftCheek || rightCheek;
+function isSkinSampleRegion(x, y, faceBox) {
+  const point = getRelativeFacePoint(x, y, faceBox);
+
+  if (!isFaceRegion(x, y, faceBox)) return false;
+  if (point.y < 0.18 || point.y > 0.86) return false;
+  if (point.x < 0.16 || point.x > 0.84) return false;
+
+  const leftEye = point.y > 0.28 && point.y < 0.45 && point.x > 0.12 && point.x < 0.43;
+  const rightEye = point.y > 0.28 && point.y < 0.45 && point.x > 0.57 && point.x < 0.88;
+  const brows = point.y > 0.2 && point.y < 0.3 && point.x > 0.16 && point.x < 0.84;
+  const noseShadow = point.y > 0.44 && point.y < 0.62 && point.x > 0.44 && point.x < 0.56;
+  const mouth = point.y > 0.62 && point.y < 0.82 && point.x > 0.28 && point.x < 0.72;
+
+  return !leftEye && !rightEye && !brows && !noseShadow && !mouth;
+}
+
+function getSkinSampleWeight(x, y, faceBox) {
+  const point = getRelativeFacePoint(x, y, faceBox);
+  const forehead =
+    point.y > 0.2 && point.y < 0.34 && point.x > 0.36 && point.x < 0.64;
+  const jaw =
+    point.y > 0.72 && point.y < 0.84 && point.x > 0.28 && point.x < 0.72;
+  const centerCheek =
+    point.y > 0.48 &&
+    point.y < 0.62 &&
+    point.x > 0.28 &&
+    point.x < 0.72 &&
+    !(point.x > 0.43 && point.x < 0.57);
+  const faceEdge = point.x < 0.24 || point.x > 0.76 || point.y > 0.78;
+
+  if (forehead) return 1.45;
+  if (jaw) return 1.25;
+  if (centerCheek) return 1.1;
+  if (faceEdge) return 0.45;
+  return 1;
 }
 
 function isSkinLikePixel(r, g, b) {
   const { brightness, saturation } = getPixelMetrics(r, g, b);
   const max = Math.max(r, g, b);
   const min = Math.min(r, g, b);
-  const makeupLikeRed = r > g * 1.32 && r > b * 1.45 && saturation > 0.34;
+  const rbRatio = r / Math.max(b, 0.01);
+  const rgRatio = r / Math.max(g, 0.01);
+  const y = 0.299 * r + 0.587 * g + 0.114 * b;
+  const cb = (b - y) * 0.564 + 0.5;
+  const cr = (r - y) * 0.713 + 0.5;
+  const makeupLikeRed = rgRatio > 1.24 && rbRatio > 1.38 && saturation > 0.28;
 
   return (
-    brightness > 0.18 &&
-    brightness < 0.92 &&
-    saturation > 0.1 &&
-    saturation < 0.46 &&
-    max - min > 0.04 &&
+    brightness > 0.24 &&
+    brightness < 0.86 &&
+    saturation > 0.055 &&
+    saturation < 0.42 &&
+    max - min > 0.025 &&
     !makeupLikeRed &&
-    r > b * 1.04 &&
-    r >= g * 0.86 &&
-    g > b * 0.72
+    rbRatio > 0.94 &&
+    rbRatio < 1.34 &&
+    rgRatio > 0.9 &&
+    rgRatio < 1.2 &&
+    cb > 0.34 &&
+    cb < 0.56 &&
+    cr > 0.48 &&
+    cr < 0.68
   );
 }
 
@@ -159,90 +467,124 @@ function createStats() {
     totalSaturation: 0,
     totalTemperature: 0,
     brightnessValues: [],
+    brightnessWeights: [],
     count: 0,
+    weightTotal: 0,
+    warmSignal: 0,
+    totalLabA: 0,
+    totalLabB: 0,
+    totalLabChroma: 0,
+    totalHue: 0,
+    hueWeight: 0,
   };
 }
 
-function addPixel(stats, r, g, b) {
-  const { brightness, saturation, temperature } = getPixelMetrics(r, g, b);
-  stats.totalBrightness += brightness;
-  stats.totalSaturation += saturation;
-  stats.totalTemperature += temperature;
+function addPixel(stats, r, g, b, weight = 1) {
+  const { brightness, saturation, temperature, hue } = getPixelMetrics(r, g, b);
+  const lab = rgbToLab(r, g, b);
+  stats.totalBrightness += brightness * weight;
+  stats.totalSaturation += saturation * weight;
+  stats.totalTemperature += temperature * weight;
+  stats.totalLabA += lab.a * weight;
+  stats.totalLabB += lab.b * weight;
+  stats.totalLabChroma += Math.hypot(lab.a, lab.b) * weight;
   stats.brightnessValues.push(brightness);
+  stats.brightnessWeights.push(weight);
   stats.count += 1;
+  stats.weightTotal += weight;
+  if (saturation > 0.055) {
+    stats.totalHue += hue * weight;
+    stats.hueWeight += weight;
+  }
+  if (brightness > 0.24 && saturation > 0.055 && lab.b > 13 && lab.a < 18) {
+    stats.warmSignal += weight;
+  }
 }
 
-function getWhiteBalance(data) {
-  let fullR = 0;
-  let fullG = 0;
-  let fullB = 0;
-  let brightR = 0;
-  let brightG = 0;
-  let brightB = 0;
-  let fullCount = 0;
-  let brightCount = 0;
+function getFaceWhiteBalance(data, size, faceBox) {
+  let faceR = 0;
+  let faceG = 0;
+  let faceB = 0;
+  let faceCount = 0;
 
   for (let i = 0; i < data.length; i += 4) {
+    const pixelIndex = i / 4;
+    const x = (pixelIndex % size) / size;
+    const y = Math.floor(pixelIndex / size) / size;
+
+    if (!isSkinSampleRegion(x, y, faceBox)) continue;
+
     const r = data[i] / 255;
     const g = data[i + 1] / 255;
     const b = data[i + 2] / 255;
-    const { brightness, saturation } = getPixelMetrics(r, g, b);
-
-    if (brightness > 0.12 && brightness < 0.96) {
-      fullR += r;
-      fullG += g;
-      fullB += b;
-      fullCount += 1;
-    }
-
-    if (brightness > 0.58 && brightness < 0.96 && saturation < 0.38) {
-      brightR += r;
-      brightG += g;
-      brightB += b;
-      brightCount += 1;
+    if (isSkinLikePixel(r, g, b)) {
+      faceR += r;
+      faceG += g;
+      faceB += b;
+      faceCount += 1;
     }
   }
 
-  const useBright = brightCount > 80;
-  const count = useBright ? brightCount : Math.max(fullCount, 1);
-  const avgR = (useBright ? brightR : fullR) / count;
-  const avgG = (useBright ? brightG : fullG) / count;
-  const avgB = (useBright ? brightB : fullB) / count;
+  if (faceCount < 80) {
+    return {
+      r: 1,
+      g: 1,
+      b: 1,
+      source: '얼굴 영역 원본',
+    };
+  }
+
+  const avgR = faceR / faceCount;
+  const avgG = faceG / faceCount;
+  const avgB = faceB / faceCount;
   const target = (avgR + avgG + avgB) / 3 || 0.5;
 
   return {
-    r: clamp(target / Math.max(avgR, 0.05), 0.74, 1.34),
-    g: clamp(target / Math.max(avgG, 0.05), 0.74, 1.34),
-    b: clamp(target / Math.max(avgB, 0.05), 0.74, 1.34),
-    source: useBright ? '밝은 중립 영역' : '전체 사진 평균',
+    r: clamp(target / Math.max(avgR, 0.05), 0.97, 1.04),
+    g: clamp(target / Math.max(avgG, 0.05), 0.97, 1.04),
+    b: clamp(target / Math.max(avgB, 0.05), 0.97, 1.04),
+    source: '얼굴 영역 평균',
   };
 }
 
 function applyWhiteBalance(r, g, b, balance) {
+  const strength = 0.08;
+
   return {
-    r: clamp(r * balance.r, 0, 1),
-    g: clamp(g * balance.g, 0, 1),
-    b: clamp(b * balance.b, 0, 1),
+    r: clamp(r + (r * balance.r - r) * strength, 0, 1),
+    g: clamp(g + (g * balance.g - g) * strength, 0, 1),
+    b: clamp(b + (b * balance.b - b) * strength, 0, 1),
   };
 }
 
 function finalizeStats(stats) {
-  if (!stats.count) {
+  if (!stats.count || !stats.weightTotal) {
     return {
       brightness: 0.52,
       saturation: 0.22,
       contrast: 0.12,
       temperature: 0,
       count: 0,
+      warmSignalRatio: 0,
+      labA: 0,
+      labB: 0,
+      labChroma: 0,
+      hue: 0,
     };
   }
 
-  const brightness = stats.totalBrightness / stats.count;
-  const saturation = stats.totalSaturation / stats.count;
-  const temperature = stats.totalTemperature / stats.count;
+  const brightness = stats.totalBrightness / stats.weightTotal;
+  const saturation = stats.totalSaturation / stats.weightTotal;
+  const temperature = stats.totalTemperature / stats.weightTotal;
+  const labA = stats.totalLabA / stats.weightTotal;
+  const labB = stats.totalLabB / stats.weightTotal;
+  const labChroma = stats.totalLabChroma / stats.weightTotal;
+  const hue = stats.hueWeight ? stats.totalHue / stats.hueWeight : 0;
   const variance =
-    stats.brightnessValues.reduce((sum, item) => sum + Math.pow(item - brightness, 2), 0) /
-    stats.count;
+    stats.brightnessValues.reduce(
+      (sum, item, index) => sum + Math.pow(item - brightness, 2) * stats.brightnessWeights[index],
+      0,
+    ) / stats.weightTotal;
 
   return {
     brightness,
@@ -250,24 +592,42 @@ function finalizeStats(stats) {
     contrast: Math.sqrt(variance),
     temperature,
     count: stats.count,
+    warmSignalRatio: stats.warmSignal / stats.weightTotal,
+    labA,
+    labB,
+    labChroma,
+    hue,
   };
 }
 
-function analyzePixels(image) {
+const labWarmBaseline = 9;
+const labWarmRange = 18;
+
+const typeProfiles = {
+  springLight: { brightness: 0.66, saturation: 0.2, contrast: 0.2, warmth: 0.38, labB: 9 },
+  springBright: { brightness: 0.58, saturation: 0.32, contrast: 0.38, warmth: 0.46, labB: 11 },
+  summerLight: { brightness: 0.68, saturation: 0.17, contrast: 0.2, warmth: 0.26, labB: 6 },
+  summerMute: { brightness: 0.52, saturation: 0.14, contrast: 0.22, warmth: 0.3, labB: 7 },
+  autumnMute: { brightness: 0.48, saturation: 0.19, contrast: 0.28, warmth: 0.66, labB: 17 },
+  autumnDeep: { brightness: 0.34, saturation: 0.27, contrast: 0.48, warmth: 0.7, labB: 19 },
+  winterBright: { brightness: 0.5, saturation: 0.42, contrast: 0.58, warmth: 0.22, labB: 5 },
+  winterDeep: { brightness: 0.32, saturation: 0.3, contrast: 0.55, warmth: 0.22, labB: 5 },
+  winterPale: { brightness: 0.72, saturation: 0.14, contrast: 0.2, warmth: 0.2, labB: 4 },
+};
+
+async function analyzePixels(image) {
   const canvas = document.createElement('canvas');
   const size = 160;
+  const faceBox = await detectFaceBox(image);
   canvas.width = size;
   canvas.height = size;
   const context = canvas.getContext('2d', { willReadFrequently: true });
   context.drawImage(image, 0, 0, size, size);
   const { data } = context.getImageData(0, 0, size, size);
-  const whiteBalance = getWhiteBalance(data);
+  const whiteBalance = getFaceWhiteBalance(data, size, faceBox);
 
-  const fullStats = createStats();
-  const faceStats = createStats();
   const skinStats = createStats();
-  const cheekSkinStats = createStats();
-  const backgroundStats = createStats();
+  let facePixelCount = 0;
 
   for (let i = 0; i < data.length; i += 4) {
     const balanced = applyWhiteBalance(
@@ -280,75 +640,307 @@ function analyzePixels(image) {
     const pixelIndex = i / 4;
     const x = (pixelIndex % size) / size;
     const y = Math.floor(pixelIndex / size) / size;
-    const inFaceRegion = isFaceRegion(x, y);
-
-    addPixel(fullStats, r, g, b);
+    const inFaceRegion = isFaceRegion(x, y, faceBox);
+    const inSkinRegion = isSkinSampleRegion(x, y, faceBox);
 
     if (inFaceRegion) {
-      addPixel(faceStats, r, g, b);
-      if (isSkinLikePixel(r, g, b)) {
-        addPixel(skinStats, r, g, b);
-        if (isCheekRegion(x, y)) addPixel(cheekSkinStats, r, g, b);
+      facePixelCount += 1;
+      if (inSkinRegion && isSkinLikePixel(r, g, b)) {
+        addPixel(skinStats, r, g, b, getSkinSampleWeight(x, y, faceBox));
       }
-    } else {
-      addPixel(backgroundStats, r, g, b);
     }
   }
 
-  const full = finalizeStats(fullStats);
-  const face = finalizeStats(faceStats);
   const skin = finalizeStats(skinStats);
-  const cheekSkin = finalizeStats(cheekSkinStats);
-  const background = finalizeStats(backgroundStats);
-  const source = cheekSkin.count > 40 ? cheekSkin : skin.count > 140 ? skin : face.count ? face : full;
-  const lightingOffset = background.brightness - 0.52;
-  const backgroundTemperatureOffset = clamp(background.temperature, -0.18, 0.18);
+  const skinCoverage = skin.count / Math.max(facePixelCount, 1);
+  const sampleScore = clamp(skin.count / 260, 0, 1);
+  const coverageScore = clamp((skinCoverage - 0.08) / 0.22, 0, 1);
+  const lightingScore = clamp(1 - Math.abs(whiteBalance.r - whiteBalance.b) * 8, 0, 1);
+  const exposureScore = skin.brightness > 0.3 && skin.brightness < 0.78 ? 1 : 0.35;
+  const confidenceScore = clamp(
+    sampleScore * 0.35 + coverageScore * 0.3 + lightingScore * 0.2 + exposureScore * 0.15,
+    0,
+    1,
+  );
+  const qualityWarning =
+    confidenceScore < 0.45
+      ? '조명 때문에 정확도가 낮을 수 있습니다. 자연광 정면 사진을 다시 업로드해주세요.'
+      : '';
 
   return {
-    brightness: clamp(source.brightness - lightingOffset * 0.5, 0, 1),
-    saturation: clamp(source.saturation - background.saturation * 0.18, 0, 1),
-    contrast: source.contrast,
-    temperature: source.temperature - backgroundTemperatureOffset * 0.55,
-    background,
+    brightness: clamp(skin.brightness, 0, 1),
+    saturation: clamp(skin.saturation, 0, 1),
+    contrast: skin.contrast,
+    temperature: skin.temperature,
+    warmSignalRatio: skin.warmSignalRatio,
+    labA: skin.labA,
+    labB: skin.labB,
+    labChroma: skin.labChroma,
+    hue: skin.hue,
     whiteBalance,
-    confidence: cheekSkin.count > 40 ? 'cheek' : skin.count > 140 ? 'skin' : 'face',
-    skinCoverage: skin.count / Math.max(face.count, 1),
+    confidence: whiteBalance.source,
+    confidenceScore,
+    faceSource: faceBox.source,
+    qualityWarning,
+    skinCoverage,
+  };
+}
+
+function getMoodDiagnostics(analysis) {
+  const brightness = analysis.brightness;
+  const saturation = analysis.saturation;
+  const contrast = clamp(analysis.contrast * 3, 0, 1);
+  const labWarmth = clamp((analysis.labB - labWarmBaseline) / labWarmRange, 0, 1);
+  const hueWarmth =
+    analysis.hue >= 32 && analysis.hue <= 58
+      ? clamp((analysis.hue - 32) / 26, 0, 1) * 0.55
+      : 0;
+  const signalWarmth = clamp((analysis.warmSignalRatio - 0.24) / 0.36, 0, 1);
+  const peachSignal = clamp((analysis.labA * 0.55 + analysis.labB - 8) / 16, 0, 1);
+  const coolPinkSignal = clamp((analysis.labA - analysis.labB * 0.55 - 4) / 14, 0, 1);
+  const clarity = clamp((analysis.labChroma - 7.5) / 13, 0, 1);
+  const grayness = clamp((10.5 - analysis.labChroma) / 8, 0, 1);
+  const warmth = clamp(
+  labWarmth * 0.62 +
+  hueWarmth * 0.12 +
+  signalWarmth * 0.22 +
+  peachSignal * 0.24 -
+  coolPinkSignal * 0.05,
+  0,
+  1,
+);
+  const undertone =
+    warmth >= 0.62
+      ? 'warm'
+      : warmth >= 0.52
+        ? 'neutral-warm'
+        : warmth >= 0.42
+          ? 'neutral'
+          : warmth >= 0.32
+            ? 'neutral-cool'
+            : 'cool';
+
+  const classifyTraits = {
+  warmth,
+  lightness: brightness,
+  clarity,
+  mutedness: grayness,
+  contrast,
+  chroma: analysis.labChroma,
+  peach: peachSignal,
+  coolPink: coolPinkSignal,
+  labB: analysis.labB,
+};
+
+const seasonTraits = {
+  springLight: {
+    warmth: 0.52,
+    lightness: 0.68,
+    clarity: 0.55,
+    mutedness: 0.25,
+    contrast: 0.25,
+    peach: 0.5,
+  },
+  springBright: {
+    warmth: 0.56,
+    lightness: 0.6,
+    clarity: 0.75,
+    mutedness: 0.15,
+    contrast: 0.45,
+    peach: 0.55,
+  },
+  summerLight: {
+    warmth: 0.34,
+    lightness: 0.68,
+    clarity: 0.45,
+    mutedness: 0.35,
+    contrast: 0.25,
+    peach: 0.25,
+  },
+  summerMute: {
+    warmth: 0.34,
+    lightness: 0.55,
+    clarity: 0.25,
+    mutedness: 0.65,
+    contrast: 0.25,
+    peach: 0.22,
+  },
+  autumnMute: {
+    warmth: 0.62,
+    lightness: 0.48,
+    clarity: 0.25,
+    mutedness: 0.6,
+    contrast: 0.35,
+    peach: 0.45,
+  },
+  autumnDeep: {
+    warmth: 0.66,
+    lightness: 0.35,
+    clarity: 0.35,
+    mutedness: 0.45,
+    contrast: 0.55,
+    peach: 0.5,
+  },
+  winterPale: {
+    warmth: 0.16,
+    lightness: 0.76,
+    clarity: 0.68,
+    mutedness: 0.12,
+    contrast: 0.18,
+    peach: 0.03,
+  },
+  winterBright: {
+    warmth: 0.22,
+    lightness: 0.55,
+    clarity: 0.8,
+    mutedness: 0.1,
+    contrast: 0.65,
+    peach: 0.08,
+  },
+  winterDeep: {
+    warmth: 0.18,
+    lightness: 0.22,
+    clarity: 0.82,
+    mutedness: 0.08,
+    contrast: 0.88,
+    peach: 0.02,
+  },
+};
+
+const weights = {
+  warmth: 2.8,
+  lightness: 0.9,
+  clarity: 1.1,
+  mutedness: 1.0,
+  contrast: 0.75,
+  peach: 1.5,
+};
+
+const scoreType = ([type, target]) => {
+  let distance = 0;
+
+  distance += Math.abs(classifyTraits.warmth - target.warmth) * weights.warmth;
+  distance += Math.abs(classifyTraits.lightness - target.lightness) * weights.lightness;
+  distance += Math.abs(classifyTraits.clarity - target.clarity) * weights.clarity;
+  distance += Math.abs(classifyTraits.mutedness - target.mutedness) * weights.mutedness;
+  distance += Math.abs(classifyTraits.contrast - target.contrast) * weights.contrast;
+  distance += Math.abs(classifyTraits.peach - target.peach) * weights.peach;
+
+  const isSpring = type.startsWith('spring');
+  const isSummer = type.startsWith('summer');
+  const isAutumn = type.startsWith('autumn');
+  const isWinter = type.startsWith('winter');
+
+  // Warm/cool guard: undertone should matter most, but not hard override.
+  if (isSpring && warmth < 0.3 && peachSignal < 0.25) distance += 0.35;
+  if (isSummer && warmth > 0.55) distance += 0.3;
+  if (isWinter && warmth > 0.42) distance += 0.35;
+  if (isAutumn && warmth < 0.45) distance += 0.35;
+
+  // Peach/warm evidence should help spring, but not force it.
+  if (isSpring && peachSignal > 0.32 && analysis.labB > 9) distance -= 0.12;
+  if ((isSummer || isWinter) && peachSignal > 0.38 && analysis.labB > 10) distance += 0.16;
+
+  // Prevent winter from winning only because of black hair / contrast.
+  if (isWinter && coolPinkSignal < 0.35 && warmth > 0.32) distance += 0.15;
+
+  // Prevent summer mute from winning only because photo looks low saturation.
+  if (type === 'summerMute' && clarity > 0.45) distance += 0.18;
+
+  // Deep seasons need genuinely low brightness.
+  if (
+  type === 'winterDeep' &&
+  (clarity < 0.58 || mutedness > 0.32)) {distance += 0.45;}
+  if (
+  type === 'winterDeep' &&
+  brightness > 0.42) {distance += 0.35;}
+  if ((type === 'winterDeep' || type === 'autumnDeep') && brightness > 0.5) distance += 0.35;
+  
+  // Winter should require clear cool evidence, not just black hair or pale skin.
+if (isWinter && clarity < 0.62) {
+  distance += 0.28;
+}
+
+if (isWinter && grayness > 0.28) {
+  distance += 0.25;
+}
+
+if (type === 'winterPale' && contrast > 0.38) {
+  distance += 0.22;
+}
+
+if (type === 'winterBright' && contrast < 0.55) {
+  distance += 0.25;
+}
+
+// Soft, airy, slightly muted faces should lean summer, not winter.
+if (isSummer && grayness > 0.25 && clarity < 0.62) {
+  distance -= 0.12;
+}
+  return Math.max(distance, 0.01);
+};
+
+const distances = Object.entries(seasonTraits).map(([type, profile]) => ({
+  type,
+  distance: scoreType([type, profile]),
+  profile,
+}));
+
+const rawTotal = distances.reduce((sum, item) => sum + Math.exp(-item.distance * 2.8), 0);
+const scores = distances
+  .map((item) => ({
+    type: item.type,
+    score: Math.exp(-item.distance * 2.8) / rawTotal,
+    profile: item.profile,
+  }))
+  .sort((first, second) => second.score - first.score);
+
+  return {
+    metrics: {
+      brightness,
+      saturation,
+      contrast,
+      temperature: analysis.temperature,
+      labA: analysis.labA,
+      labB: analysis.labB,
+      labChroma: analysis.labChroma,
+      hue: analysis.hue,
+      labWarmth,
+      hueWarmth,
+      warmSignalRatio: analysis.warmSignalRatio,
+      peachSignal,
+      coolPinkSignal,
+      clarity,
+      grayness,
+      warmth,
+      undertone,
+      confidenceScore: analysis.confidenceScore,
+      skinCoverage: analysis.skinCoverage,
+      source: analysis.confidence,
+      faceSource: analysis.faceSource,
+    },
+    scores,
+    winner: scores[0].type,
   };
 }
 
 function getMood(analysis) {
   if (!analysis) return 'summerMute';
-
-  const brightness = analysis.brightness;
-  const saturation = analysis.saturation;
-  const contrast = clamp(analysis.contrast * 3, 0, 1);
-  const warmth = clamp((analysis.temperature - 0.22) / 0.26, 0, 1);
-  const typeProfiles = {
-    springLight: { brightness: 0.68, saturation: 0.23, contrast: 0.22, warmth: 0.78 },
-    springBright: { brightness: 0.62, saturation: 0.42, contrast: 0.45, warmth: 0.82 },
-    summerLight: { brightness: 0.68, saturation: 0.2, contrast: 0.2, warmth: 0.24 },
-    summerMute: { brightness: 0.52, saturation: 0.16, contrast: 0.22, warmth: 0.28 },
-    autumnMute: { brightness: 0.48, saturation: 0.2, contrast: 0.28, warmth: 0.7 },
-    autumnDeep: { brightness: 0.34, saturation: 0.28, contrast: 0.48, warmth: 0.76 },
-    winterBright: { brightness: 0.5, saturation: 0.43, contrast: 0.58, warmth: 0.18 },
-    winterDeep: { brightness: 0.32, saturation: 0.3, contrast: 0.55, warmth: 0.2 },
-    winterPale: { brightness: 0.72, saturation: 0.16, contrast: 0.2, warmth: 0.18 },
-  };
-
-  const scoreProfile = (profile) => {
-    const brightnessDistance = Math.abs(brightness - profile.brightness) * 1.15;
-    const saturationDistance = Math.abs(saturation - profile.saturation) * 1.35;
-    const contrastDistance = Math.abs(contrast - profile.contrast) * 0.9;
-    const warmthDistance = Math.abs(warmth - profile.warmth) * 1.05;
-    return brightnessDistance + saturationDistance + contrastDistance + warmthDistance;
-  };
-
-  return Object.entries(typeProfiles).sort(
-    (first, second) => scoreProfile(first[1]) - scoreProfile(second[1]),
-  )[0][0];
+  if (analysis.confidenceScore < 0.45) return null;
+  return getMoodDiagnostics(analysis).winner;
 }
 
 function getRecommendations(mood) {
+  if (!mood) {
+    return {
+      lip: '신뢰도가 낮아 추천을 보류했어요.',
+      blush: '자연광에서 얼굴이 정면으로 보이는 사진을 다시 업로드해 주세요.',
+      eyes: '눈/입술/머리카락보다 피부 영역이 잘 보이는 사진이 좋아요.',
+      hair: '필터, 강한 색조명, 역광은 피해주세요.',
+      outfit: '재업로드 후 더 안정적인 팔레트를 보여줄게요.',
+    };
+  }
+
   const base = recommendationMap[mood];
 
   return {
@@ -362,22 +954,23 @@ function getRecommendations(mood) {
 
 function getMoodExplanation(mood, analysis) {
   if (!analysis) return '사진을 업로드하면 얼굴 후보 영역과 피부색 픽셀을 우선 분석해 결과를 보여줘요.';
+  if (analysis.qualityWarning) return analysis.qualityWarning;
 
   const sourceText =
-    analysis.confidence === 'cheek'
-      ? '립과 아이메이크업 영향을 줄이기 위해 볼 쪽 피부 후보 픽셀을 중심으로 분석했어요.'
-      : analysis.confidence === 'skin'
-      ? '얼굴 후보 영역 안에서 피부색처럼 보이는 픽셀을 중심으로 분석했어요.'
-      : '피부색 픽셀이 충분하지 않아 얼굴 후보 영역 전체를 기준으로 분석했어요.';
-  const lightingText = `${analysis.whiteBalance?.source || '사진 평균'}을 기준으로 조명 색감을 먼저 보정했어요.`;
+    analysis.faceSource === 'face-detector'
+      ? '브라우저 얼굴 감지로 얼굴 위치를 잡고, 눈/입술/머리카락/옷/배경을 제외한 피부 후보 픽셀만 분석했어요.'
+      : '얼굴 감지 기능을 사용할 수 없어 중앙 얼굴 후보 영역에서 피부 후보 픽셀만 분석했어요.';
+  const lightingText = `${analysis.whiteBalance?.source || '피부 영역'}을 기준으로 조명 색감을 약하게 보정했어요.`;
   const brightnessText =
     analysis.brightness > 0.6 ? '밝기가 높고' : analysis.brightness < 0.42 ? '밝기가 낮고' : '밝기가 균형 있고';
   const contrastText = analysis.contrast > 0.2 ? '대비가 또렷하며' : '대비가 부드러우며';
   const chromaText = analysis.saturation > 0.32 ? '채도가 선명하게' : '채도가 차분하게';
+  const diagnostics = getMoodDiagnostics(analysis);
+  const warmth = diagnostics.metrics.warmth;
   const tempText =
-    analysis.temperature > 0.08
+    warmth > 0.58
       ? '따뜻한 색감으로'
-      : analysis.temperature < -0.02
+      : warmth < 0.34
         ? '차가운 색감으로'
         : '중립적인 색감으로';
 
@@ -390,6 +983,14 @@ function metricLabel(value, labels) {
   return labels[2];
 }
 
+function formatNumber(value) {
+  return Number.isFinite(value) ? value.toFixed(3) : '0.000';
+}
+
+function formatPercent(value) {
+  return Number.isFinite(value) ? `${Math.round(value * 100)}%` : '0%';
+}
+
 function App() {
   const fileInputRef = useRef(null);
   const [preview, setPreview] = useState('');
@@ -400,6 +1001,10 @@ function App() {
   const [isDragging, setIsDragging] = useState(false);
 
   const finalMood = useMemo(() => getMood(analysis), [analysis]);
+  const diagnostics = useMemo(
+    () => (analysis ? getMoodDiagnostics(analysis) : null),
+    [analysis],
+  );
   const moodExplanation = useMemo(
     () => getMoodExplanation(finalMood, analysis),
     [finalMood, analysis],
@@ -420,10 +1025,13 @@ function App() {
       setPreview(photo);
 
       const image = new Image();
-      image.onload = () => {
+      image.onload = async () => {
         setPreviewAspect(`${image.naturalWidth} / ${image.naturalHeight}`);
-        setAnalysis(analyzePixels(image));
-        setIsAnalyzing(false);
+        try {
+          setAnalysis(await analyzePixels(image));
+        } finally {
+          setIsAnalyzing(false);
+        }
       };
       image.onerror = () => {
         setAnalysis(null);
@@ -532,13 +1140,21 @@ function App() {
               <span>분석된 퍼스널컬러</span>
             </div>
             <div className="mood-name">
-              {isAnalyzing ? '분석 중...' : analysis ? moodLabels[finalMood] : '사진 대기'}
+              {isAnalyzing
+                ? '분석 중...'
+                : analysis
+                  ? finalMood
+                    ? moodLabels[finalMood]
+                    : '분석 보류'
+                  : '사진 대기'}
             </div>
-            <div className="swatches" aria-label={`${finalMood} color palette`}>
-              {swatches[finalMood].map((color) => (
-                <span key={color} style={{ backgroundColor: color }} />
-              ))}
-            </div>
+            {finalMood && (
+              <div className="swatches" aria-label={`${finalMood} color palette`}>
+                {swatches[finalMood].map((color) => (
+                  <span key={color} style={{ backgroundColor: color }} />
+                ))}
+              </div>
+            )}
             <p className="mood-explanation">{moodExplanation}</p>
             <div className="analysis-strip">
               <Metric
@@ -578,10 +1194,10 @@ function App() {
               />
               <Metric
                 label="온도"
-                value={analysis ? clamp((analysis.temperature + 0.08) / 0.28, 0, 1) : 0.5}
+                value={diagnostics ? diagnostics.metrics.warmth : 0.5}
                 text={
-                  analysis
-                    ? metricLabel(clamp((analysis.temperature + 0.08) / 0.28, 0, 1), [
+                  diagnostics
+                    ? metricLabel(diagnostics.metrics.warmth, [
                         '쿨',
                         '중립',
                         '웜',
@@ -603,6 +1219,50 @@ function App() {
             <Recommendation title="헤어 컬러" value={recommendations.hair} />
             <Recommendation title="옷 팔레트" value={recommendations.outfit} />
           </article>
+
+          {diagnostics && (
+            <article className="result-card debug-card">
+              <div className="card-heading">
+                <Sparkles size={20} aria-hidden="true" />
+                <span>분석 디버그</span>
+              </div>
+              <div className="debug-metrics">
+                <DebugMetric label="brightness" value={diagnostics.metrics.brightness} />
+                <DebugMetric label="saturation" value={diagnostics.metrics.saturation} />
+                <DebugMetric label="contrast" value={diagnostics.metrics.contrast} />
+                <DebugMetric label="Lab a" value={diagnostics.metrics.labA} />
+                <DebugMetric label="Lab b" value={diagnostics.metrics.labB} />
+                <DebugMetric label="Lab chroma" value={diagnostics.metrics.labChroma} />
+                <DebugMetric label="hue" value={diagnostics.metrics.hue} />
+                <DebugMetric label="Lab warmth" value={diagnostics.metrics.labWarmth} />
+                <DebugMetric label="warm signal" value={diagnostics.metrics.warmSignalRatio} />
+                <DebugMetric label="peach" value={diagnostics.metrics.peachSignal} />
+                <DebugMetric label="cool pink" value={diagnostics.metrics.coolPinkSignal} />
+                <DebugMetric label="clarity" value={diagnostics.metrics.clarity} />
+                <DebugMetric label="grayness" value={diagnostics.metrics.grayness} />
+                <DebugMetric label="warmth" value={diagnostics.metrics.warmth} />
+                <DebugMetric label="confidence" value={diagnostics.metrics.confidenceScore} />
+                <DebugMetric label="skin coverage" value={diagnostics.metrics.skinCoverage} />
+              </div>
+              <div className="debug-meta">
+                <span>source: {diagnostics.metrics.source}</span>
+                <span>face: {diagnostics.metrics.faceSource}</span>
+                <span>undertone: {diagnostics.metrics.undertone}</span>
+                <span>Lab warmth baseline: {labWarmBaseline}</span>
+                <span>type score: confidence share</span>
+              </div>
+              <div className="score-list">
+                {diagnostics.scores.map(({ type, score }, index) => (
+                  <div className="score-row" key={type}>
+                    <span>
+                      {index + 1}. {moodLabels[type]}
+                    </span>
+                    <strong>{formatPercent(score)}</strong>
+                  </div>
+                ))}
+              </div>
+            </article>
+          )}
         </section>
       )}
     </main>
@@ -619,6 +1279,15 @@ function Metric({ label, value, text }) {
       <div className="meter" aria-hidden="true">
         <span style={{ width: `${clamp(value, 0.08, 1) * 100}%` }} />
       </div>
+    </div>
+  );
+}
+
+function DebugMetric({ label, value }) {
+  return (
+    <div className="debug-metric">
+      <span>{label}</span>
+      <strong>{formatNumber(value)}</strong>
     </div>
   );
 }

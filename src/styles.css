@@ -293,13 +293,14 @@ input[type="file"] {
 
 .swatches {
   display: grid;
-  grid-template-columns: repeat(5, minmax(34px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(34px, 1fr));
   gap: 8px;
   margin-top: 22px;
 }
 
 .swatches span {
-  min-height: 46px;
+  min-height: 38px;
+  aspect-ratio: 1;
   border-radius: 8px;
   border: 1px solid rgba(0, 0, 0, 0.08);
 }
@@ -381,6 +382,71 @@ input[type="file"] {
   color: #8c7768;
 }
 
+.debug-card {
+  grid-column: 1 / -1;
+}
+
+.debug-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.debug-metric {
+  min-height: 62px;
+  padding: 12px;
+  border: 1px solid #e2d8cc;
+  border-radius: 8px;
+  background: #fffaf3;
+  display: grid;
+  align-content: center;
+  gap: 5px;
+}
+
+.debug-metric span,
+.debug-meta span {
+  color: #806f62;
+  font-size: 0.76rem;
+  font-weight: 750;
+}
+
+.debug-metric strong {
+  color: #2d2521;
+  font-size: 1rem;
+}
+
+.debug-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-top: 12px;
+}
+
+.score-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px 14px;
+  margin-top: 18px;
+}
+
+.score-row {
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #f2eadf;
+  color: #4f443d;
+  font-size: 0.84rem;
+}
+
+.score-row strong {
+  color: #241d1b;
+}
+
 @media (max-width: 820px) {
   .app-shell {
     width: min(100vw - 24px, 620px);
@@ -401,6 +467,11 @@ input[type="file"] {
   }
 
   .segments {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .debug-metrics,
+  .score-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
