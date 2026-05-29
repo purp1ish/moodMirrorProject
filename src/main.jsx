@@ -290,6 +290,84 @@ const recommendationMap = {
   },
 };
 
+const recommendationDetails = {
+  springLight: {
+    lip: { color: '#ffc7ad', shade: 'Peach Coral', products: ['Rom&nd Glasting Color Gloss 01', 'Peripera Ink Mood Glowy Tint 03', 'BBIA Glow Lip Tint 01'] },
+    blush: { color: '#ffd1da', shade: 'Clear Baby Peach', products: ['Dasique Blending Mood Cheek 01', 'Rom&nd Better Than Cheek Peach Chip'] },
+    eyes: { colors: ['#fff1b8', '#ffe8c7', '#8f6b54'], shade: 'Champagne beige + soft brown line' },
+    hair: { color: '#b9805a', shade: 'Milk Brown' },
+    outfit: { colors: ['#fff7dc', '#ffd8b8', '#bfe6ae', '#8fc7e8'], shade: 'Cream, peach, mint, light sky blue' },
+  },
+  springBright: {
+    lip: { color: '#ff6f61', shade: 'Bright Coral Red', products: ['BBIA Last Velvet Tint 12', 'Rom&nd Juicy Lasting Tint 22', 'Peripera Ink Mood Glowy Tint 05'] },
+    blush: { color: '#ff9f8c', shade: 'Clear Coral Pink', products: ['Dasique Blending Mood Cheek 02', 'CLIO Air Blur Whip Blush Coral'] },
+    eyes: { colors: ['#fff7cf', '#ffd447', '#6b3f24'], shade: 'Gold shimmer + clear brown' },
+    hair: { color: '#b56b35', shade: 'Caramel Brown' },
+    outfit: { colors: ['#fff7cf', '#ffba32', '#ff6f61', '#34b67a'], shade: 'Ivory, vivid yellow, coral, clear green' },
+  },
+  summerLight: {
+    lip: { color: '#efcfe0', shade: 'Light Cool Pink', products: ['Rom&nd Dewyful Water Tint 13', 'Peripera Water Bare Tint 07', 'Laka Fruity Glam Tint 103'] },
+    blush: { color: '#f5dcea', shade: 'Baby Lavender Pink', products: ['Dasique Blending Mood Cheek Cool Pink', 'Rom&nd Better Than Cheek Blueberry Chip'] },
+    eyes: { colors: ['#f5f6ff', '#d8c7e8', '#7b7183'], shade: 'Rose beige + light taupe' },
+    hair: { color: '#6f645f', shade: 'Ash Beige Brown' },
+    outfit: { colors: ['#ffffff', '#dbe8ff', '#f5dcea', '#d8c7e8'], shade: 'White, light blue, lavender, cool pink' },
+  },
+  summerMute: {
+    lip: { color: '#b999a6', shade: 'Muted Rose', products: ['Rom&nd Zero Velvet Tint 19', 'BBIA Last Velvet Tint 25', 'Peripera Ink Velvet 17'] },
+    blush: { color: '#c9b8c0', shade: 'Dusty Rose Beige', products: ['Dasique Blending Mood Cheek 04', 'Rom&nd Better Than Cheek Pear Chip'] },
+    eyes: { colors: ['#efe8e4', '#a9b4bd', '#5f6978'], shade: 'Taupe + soft gray brown' },
+    hair: { color: '#5f5751', shade: 'Matte Ash Brown' },
+    outfit: { colors: ['#d2bfc7', '#8fa0ac', '#9f8fa3', '#5f6978'], shade: 'Dusty pink, gray blue, mauve, soft navy' },
+  },
+  autumnMute: {
+    lip: { color: '#a96c45', shade: 'Brick Beige', products: ['Rom&nd Zero Velvet Tint 23', 'BBIA Last Velvet Tint 23', 'Peripera Ink Mood Matte 13'] },
+    blush: { color: '#c9915f', shade: 'Ginger Nude Peach', products: ['3CE Mood Recipe Face Blush Nude Peach', 'Rom&nd Better Than Cheek Ginger Night'] },
+    eyes: { colors: ['#eadcc0', '#b58b65', '#6a5b49'], shade: 'Camel brown + olive shadow' },
+    hair: { color: '#4b3328', shade: 'Chocolate Brown' },
+    outfit: { colors: ['#c7a27a', '#7f8a63', '#9b5f3f', '#a88b3f'], shade: 'Camel, olive, brick, mustard' },
+  },
+  autumnDeep: {
+    lip: { color: '#7c1f2d', shade: 'Deep Brick Wine', products: ['Rom&nd Zero Velvet Tint 24', 'BBIA Last Velvet Tint 20', '3CE Blur Water Tint Sepia'] },
+    blush: { color: '#9b5a2e', shade: 'Deep Peach Brown', products: ['3CE Mood Recipe Face Blush Rose Beige', 'Rom&nd Better Than Cheek Fig Chip'] },
+    eyes: { colors: ['#f1dcc0', '#8f4728', '#191614'], shade: 'Espresso brown + deep gold point' },
+    hair: { color: '#241713', shade: 'Dark Chocolate' },
+    outfit: { colors: ['#5a2f24', '#39422d', '#6f1f28', '#f1dcc0'], shade: 'Dark brown, deep khaki, burgundy, cream' },
+  },
+  winterBright: {
+    lip: { color: '#f60049', shade: 'Clear Cherry Red', products: ['Rom&nd Juicy Lasting Tint 12', 'Peripera Ink Mood Glowy Tint 12', 'Laka Fruity Glam Tint 115'] },
+    blush: { color: '#ff4fa3', shade: 'Clear Cool Pink', products: ['CLIO Air Blur Whip Blush Pink', 'Dasique Blending Mood Cheek Cool Blending'] },
+    eyes: { colors: ['#ffffff', '#101114', '#00e0ff'], shade: 'Black liner + icy shimmer' },
+    hair: { color: '#0a0b10', shade: 'Blue Black' },
+    outfit: { colors: ['#ffffff', '#101114', '#0047ff', '#f60049'], shade: 'Optic white, black, royal blue, fuchsia' },
+  },
+  winterDeep: {
+    lip: { color: '#7d1034', shade: 'Deep Plum Wine', products: ['Rom&nd Blur Fudge Tint 06', 'BBIA Last Velvet Tint 36', '3CE Velvet Lip Tint Daffodil'] },
+    blush: { color: '#8a1438', shade: 'Deep Berry Rose', products: ['Dasique Blending Mood Cheek Berry Smoothie', 'Rom&nd Better Than Cheek Vine Nude'] },
+    eyes: { colors: ['#f2f0f4', '#34214a', '#090a0f'], shade: 'Smoky gray + black brown' },
+    hair: { color: '#08090c', shade: 'Jet Black' },
+    outfit: { colors: ['#17151c', '#111827', '#7d1034', '#d9e2f3'], shade: 'Black, deep navy, wine, icy white' },
+  },
+  winterPale: {
+    lip: { color: '#efdff8', shade: 'Icy Pink Gloss', products: ['Rom&nd Glasting Water Gloss 00', 'Peripera Water Bare Tint 06', 'Laka Fruity Glam Tint 101'] },
+    blush: { color: '#ead9ef', shade: 'Pale Lavender Pink', products: ['Dasique Pastel Blusher Lavender', 'Rom&nd Better Than Cheek Blueberry Chip'] },
+    eyes: { colors: ['#ffffff', '#dbe8ff', '#cfd5e6'], shade: 'Icy beige + clean lashes' },
+    hair: { color: '#2d3038', shade: 'Soft Black' },
+    outfit: { colors: ['#ffffff', '#edf4ff', '#f1dff2', '#dfe3f1'], shade: 'White, pale blue, icy pink, silver gray' },
+  },
+};
+
+const celebrityMatches = {
+  springLight: ['IU', 'Suzy', 'Park Bo-young'],
+  springBright: ['Jang Won-young', 'Nayeon', 'Joy'],
+  summerLight: ['Taeyeon', 'Kim Go-eun', 'Yeri'],
+  summerMute: ['Jennie', 'Han So-hee', 'Bae Suzy'],
+  autumnMute: ['Lee Hyori', 'Hwasa', 'Kim Min-hee'],
+  autumnDeep: ['Kim Hye-soo', 'Han Ye-seul', 'Solar'],
+  winterBright: ['Karina', 'Winter', 'Jisoo'],
+  winterDeep: ['Krystal', 'Seulgi', 'Kim Tae-ri'],
+  winterPale: ['Irene', 'Miyeon', 'Sakura'],
+};
+
 function clamp(value, min, max) {
   return Math.min(max, Math.max(min, value));
 }
@@ -628,6 +706,8 @@ async function analyzePixels(image) {
 
   const skinStats = createStats();
   let facePixelCount = 0;
+  let hairBrightnessTotal = 0;
+  let hairPixelCount = 0;
 
   for (let i = 0; i < data.length; i += 4) {
     const balanced = applyWhiteBalance(
@@ -643,11 +723,25 @@ async function analyzePixels(image) {
     const inFaceRegion = isFaceRegion(x, y, faceBox);
     const inSkinRegion = isSkinSampleRegion(x, y, faceBox);
 
-    if (inFaceRegion) {
-      facePixelCount += 1;
-      if (inSkinRegion && isSkinLikePixel(r, g, b)) {
-        addPixel(skinStats, r, g, b, getSkinSampleWeight(x, y, faceBox));
-      }
+  if (inFaceRegion) {
+  facePixelCount += 1;
+
+    if (inSkinRegion && isSkinLikePixel(r, g, b)) {
+    addPixel(skinStats, r, g, b, getSkinSampleWeight(x, y, faceBox));
+    }
+
+    const point = getRelativeFacePoint(x, y, faceBox);
+    const isHairLike =
+     point.y < 0.42 &&
+     point.x > 0.08 &&
+     point.x < 0.92 &&
+     Math.max(r, g, b) < 0.28 &&
+     getPixelMetrics(r, g, b).saturation < 0.45;
+
+    if (isHairLike) {
+      hairBrightnessTotal += (r + g + b) / 3;
+      hairPixelCount += 1;
+     }
     }
   }
 
@@ -667,6 +761,10 @@ async function analyzePixels(image) {
       ? '조명 때문에 정확도가 낮을 수 있습니다. 자연광 정면 사진을 다시 업로드해주세요.'
       : '';
 
+  const hairBrightness = hairPixelCount
+  ? hairBrightnessTotal / hairPixelCount
+  : 0.25;
+
   return {
     brightness: clamp(skin.brightness, 0, 1),
     saturation: clamp(skin.saturation, 0, 1),
@@ -683,6 +781,8 @@ async function analyzePixels(image) {
     faceSource: faceBox.source,
     qualityWarning,
     skinCoverage,
+    hairBrightness,
+    hairContrast: clamp(Math.min(skin.brightness - hairBrightness, 0.45), 0, 1),
   };
 }
 
@@ -698,7 +798,10 @@ function getMoodDiagnostics(analysis) {
   const signalWarmth = clamp((analysis.warmSignalRatio - 0.24) / 0.36, 0, 1);
   const peachSignal = clamp((analysis.labA * 0.55 + analysis.labB - 8) / 16, 0, 1);
   const coolPinkSignal = clamp((analysis.labA - analysis.labB * 0.55 - 4) / 14, 0, 1);
-  const clarity = clamp((analysis.labChroma - 7.5) / 13, 0, 1);
+  const skinClarity =
+    clamp((analysis.labChroma - 7.5) / 13, 0, 1);
+
+  const clarity = clamp(skinClarity * 0.6 + analysis.hairContrast * 0.4, 0, 1);  
   const grayness = clamp((10.5 - analysis.labChroma) / 8, 0, 1);
   const warmth = clamp(
   labWarmth * 0.62 +
@@ -730,6 +833,7 @@ function getMoodDiagnostics(analysis) {
   peach: peachSignal,
   coolPink: coolPinkSignal,
   labB: analysis.labB,
+  hairContrast: analysis.hairContrast || 0,
 };
 
 const seasonTraits = {
@@ -858,10 +962,59 @@ const scoreType = ([type, target]) => {
   
   // Winter should require clear cool evidence, not just black hair or pale skin.
 if (isWinter && clarity < 0.62) {
-  distance += 0.28;
+  distance += 0.18;
 }
 
-if (isWinter && grayness > 0.28) {
+if (isWinter && grayness > 0.36) {
+  distance += 0.12;
+}
+
+// Bright contrast should support winter bright.
+if (
+  type === 'winterBright' &&
+  brightness > 0.55 &&
+  contrast > 0.35 &&
+  clarity > 0.45
+) {
+  distance -= 0.35;
+}
+
+// High hair-to-skin contrast should support clear winter types.
+if (
+  type === 'winterBright' &&
+  classifyTraits.hairContrast > 0.34
+) {
+  distance -= 0.20;
+}
+
+if (
+  type === 'winterDeep' &&
+  classifyTraits.hairContrast > 0.38 &&
+  brightness < 0.52
+) {
+  distance -= 0.25;
+}
+
+// Low contrast should support light seasons.
+if (
+  (type === 'summerLight' || type === 'springLight') &&
+  classifyTraits.hairContrast < 0.35
+) {
+  distance -= 0.20;
+}
+
+if (
+  isWinter &&
+  classifyTraits.hairContrast < 0.22
+) {
+  distance += 0.18;
+}
+
+// If contrast is high, light seasons should not win too easily.
+if (
+  (type === 'springLight' || type === 'summerLight') &&
+  contrast > 0.38
+) {
   distance += 0.25;
 }
 
@@ -905,6 +1058,10 @@ const scores = distances
       labB: analysis.labB,
       labChroma: analysis.labChroma,
       hue: analysis.hue,
+
+      hairContrast: analysis.hairContrast || 0,
+      hairBrightness: analysis.hairBrightness || 0,
+
       labWarmth,
       hueWarmth,
       warmSignalRatio: analysis.warmSignalRatio,
@@ -1000,6 +1157,10 @@ function App() {
   const [isAnalyzing, setIsAnalyzing] = useState(false);
   const [isDragging, setIsDragging] = useState(false);
 
+  const videoRef = useRef(null);
+  const streamRef = useRef(null);
+  const [cameraOpen, setCameraOpen] = useState(false);
+
   const finalMood = useMemo(() => getMood(analysis), [analysis]);
   const diagnostics = useMemo(
     () => (analysis ? getMoodDiagnostics(analysis) : null),
@@ -1062,6 +1223,62 @@ function App() {
     if (fileInputRef.current) fileInputRef.current.value = '';
   };
 
+  const openCamera = async () => {
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({
+      video: {
+        facingMode: "user",
+      },
+    });
+
+    streamRef.current = stream;
+    setCameraOpen(true);
+
+    setTimeout(() => {
+      if (videoRef.current) {
+        videoRef.current.srcObject = stream;
+      }
+    }, 100);
+  } catch (err) {
+    console.error(err);
+    alert("카메라를 사용할 수 없습니다.");
+  }
+};
+
+const closeCamera = () => {
+  streamRef.current?.getTracks().forEach((track) => track.stop());
+  setCameraOpen(false);
+};
+
+const capturePhoto = () => {
+  const canvas = document.createElement("canvas");
+
+  canvas.width = videoRef.current.videoWidth;
+  canvas.height = videoRef.current.videoHeight;
+
+  const ctx = canvas.getContext("2d");
+
+  ctx.drawImage(
+    videoRef.current,
+    0,
+    0,
+    canvas.width,
+    canvas.height
+  );
+
+  canvas.toBlob((blob) => {
+    const file = new File(
+      [blob],
+      "camera-photo.jpg",
+      { type: "image/jpeg" }
+    );
+
+    handleFile(file);
+  });
+
+  closeCamera();
+};
+
   return (
     <main className="app-shell">
       <section className="top-bar" aria-label="MoodMirror header">
@@ -1069,7 +1286,12 @@ function App() {
           <Sparkles size={18} aria-hidden="true" />
           <span>MoodMirror</span>
         </div>
-        <button className="icon-button" type="button" aria-label="Open camera mode">
+        <button
+          className="icon-button"
+          type="button"
+          aria-label="Open camera mode"
+          onClick={openCamera}
+        >
           <Camera size={19} aria-hidden="true" />
         </button>
       </section>
@@ -1117,6 +1339,7 @@ function App() {
             ref={fileInputRef}
             type="file"
             accept="image/*"
+            capture="user"
             onChange={(event) => handleFile(event.target.files?.[0])}
           />
 
@@ -1213,11 +1436,26 @@ function App() {
               <Palette size={20} aria-hidden="true" />
               <span>추천 결과</span>
             </div>
-            <Recommendation title="립 컬러" value={recommendations.lip} />
-            <Recommendation title="블러셔" value={recommendations.blush} />
-            <Recommendation title="아이 메이크업" value={recommendations.eyes} />
-            <Recommendation title="헤어 컬러" value={recommendations.hair} />
-            <Recommendation title="옷 팔레트" value={recommendations.outfit} />
+            {finalMood ? (
+              <>
+                <CelebrityMatch mood={finalMood} />
+                <div className="recommendation-cards">
+                  <RecommendationCard type="lip" title="Lip" data={recommendationDetails[finalMood].lip} />
+                  <RecommendationCard type="blush" title="Blush" data={recommendationDetails[finalMood].blush} />
+                  <RecommendationCard type="eyes" title="Eye Makeup" data={recommendationDetails[finalMood].eyes} />
+                  <RecommendationCard type="hair" title="Hair Color" data={recommendationDetails[finalMood].hair} />
+                  <RecommendationCard type="outfit" title="Outfit Palette" data={recommendationDetails[finalMood].outfit} />
+                </div>
+              </>
+            ) : (
+              <>
+                <Recommendation title="립 컬러" value={recommendations.lip} />
+                <Recommendation title="블러셔" value={recommendations.blush} />
+                <Recommendation title="아이 메이크업" value={recommendations.eyes} />
+                <Recommendation title="헤어 컬러" value={recommendations.hair} />
+                <Recommendation title="옷 팔레트" value={recommendations.outfit} />
+              </>
+            )}
           </article>
 
           {diagnostics && (
@@ -1230,6 +1468,8 @@ function App() {
                 <DebugMetric label="brightness" value={diagnostics.metrics.brightness} />
                 <DebugMetric label="saturation" value={diagnostics.metrics.saturation} />
                 <DebugMetric label="contrast" value={diagnostics.metrics.contrast} />
+                <DebugMetric label="hair contrast" value={diagnostics.metrics.hairContrast}/>
+                <DebugMetric label="hair brightness" value={diagnostics.metrics.hairBrightness}/>
                 <DebugMetric label="Lab a" value={diagnostics.metrics.labA} />
                 <DebugMetric label="Lab b" value={diagnostics.metrics.labB} />
                 <DebugMetric label="Lab chroma" value={diagnostics.metrics.labChroma} />
@@ -1265,6 +1505,37 @@ function App() {
           )}
         </section>
       )}
+      {cameraOpen && (
+        <div className="camera-modal">
+          <div className="camera-box">
+
+            <video
+              ref={videoRef}
+              autoPlay
+              playsInline
+            />
+
+            <div className="camera-actions">
+              <button
+                className="capture-button"
+                onClick={capturePhoto}
+              >
+                📸 사진 찍기
+              </button>
+
+              <button
+                className="close-button"
+                onClick={closeCamera}
+              >
+                닫기
+              </button>
+            </div>
+
+          </div>
+        </div>
+      )}
+
+
     </main>
   );
 }
@@ -1300,6 +1571,45 @@ function Recommendation({ title, value }) {
         <p>{value}</p>
       </div>
       <ChevronRight size={17} aria-hidden="true" />
+    </div>
+  );
+}
+
+function CelebrityMatch({ mood }) {
+  return (
+    <div className="celebrity-match">
+      <span className="mini-label">Celebrity Match</span>
+      <h2>{moodLabels[mood]} 무드와 비슷한 이미지</h2>
+      <div className="celebrity-list">
+        {celebrityMatches[mood].map((name) => (
+          <span key={name}>{name}</span>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function RecommendationCard({ type, title, data }) {
+  const colors = data.colors || [data.color];
+
+  return (
+    <div className={`recommendation-card ${type}`}>
+      <div className="recommendation-card-top">
+        <span className="mini-label">{title}</span>
+        <div className="mini-swatches" aria-hidden="true">
+          {colors.map((color) => (
+            <span key={color} style={{ backgroundColor: color }} />
+          ))}
+        </div>
+      </div>
+      <h3>{data.shade}</h3>
+      {data.products && (
+        <ul>
+          {data.products.map((product) => (
+            <li key={product}>{product}</li>
+          ))}
+        </ul>
+      )}
     </div>
   );
 }
