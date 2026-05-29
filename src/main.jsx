@@ -357,15 +357,15 @@ const recommendationDetails = {
 };
 
 const celebrityMatches = {
-  springLight: ['IU', 'Suzy', 'Park Bo-young'],
-  springBright: ['Jang Won-young', 'Nayeon', 'Joy'],
-  summerLight: ['Taeyeon', 'Kim Go-eun', 'Yeri'],
-  summerMute: ['Jennie', 'Han So-hee', 'Bae Suzy'],
-  autumnMute: ['Lee Hyori', 'Hwasa', 'Kim Min-hee'],
-  autumnDeep: ['Kim Hye-soo', 'Han Ye-seul', 'Solar'],
-  winterBright: ['Karina', 'Winter', 'Jisoo'],
-  winterDeep: ['Krystal', 'Seulgi', 'Kim Tae-ri'],
-  winterPale: ['Irene', 'Miyeon', 'Sakura'],
+  springLight: [ 'Winter(aespa)', 'Song Hyekyo', 'Sulli'],
+  springBright: ['IU', 'Suzy', 'Joy(Red Velvet)', 'Chuu'],
+  summerLight: ['Taeyeon(SNSD)', 'Nayeon(TWICE)','Jang Wonyoung'],
+  summerMute: ['Kim Taeri', 'Kim Jiwon', 'Kim Go-eun'],
+  autumnMute: ['Jennie(Blackpink)', 'Rosé(Blackpink)', 'Shin Se-kyung'],
+  autumnDeep: ['Lee Hyori', 'Kim Yoojung', 'Han Ye-seul'],
+  winterBright: ['Karina(aespa)', 'Chungha', 'Cheayoung(TWICE)'],
+  winterDeep: ['Jisoo(Blackpink)', 'Seo Yeji', 'Kim Hyesoo'],
+  winterPale: ['Kim Minjoo', "Yuna(ITZY)"],
 };
 
 function clamp(value, min, max) {
