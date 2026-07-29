@@ -11,15 +11,15 @@ export const moodLabels = {
 };
 
 export const celebrityMatches = {
-  springLight: ['Winter(aespa)', 'Song Hyekyo', 'Sulli'],
-  springBright: ['IU', 'Suzy', 'Joy(Red Velvet)', 'Chuu'],
-  summerLight: ['Taeyeon(SNSD)', 'Nayeon(TWICE)', 'Jang Wonyoung'],
-  summerMuted: ['Kim Taeri', 'Kim Jiwon', 'Kim Go-eun'],
-  autumnMuted: ['Jennie(Blackpink)', 'Rose(Blackpink)', 'Shin Se-kyung'],
-  autumnDeep: ['Lee Hyori', 'Kim Yoojung', 'Han Ye-seul'],
-  winterBright: ['Karina(aespa)', 'Chungha', 'Chaeyoung(TWICE)'],
-  winterDeep: ['Jisoo(Blackpink)', 'Seo Yeji', 'Kim Hyesoo'],
-  winterPale: ['Kim Minjoo', 'Yuna(ITZY)'],
+  springLight: ['Blake Lively', 'Elle Fanning', 'Amanda Seyfried'],
+  springBright: ['Beyonce', 'Rihanna', 'Jessica Alba'],
+  summerLight: ['Cate Blanchett', 'Naomi Watts', 'Saoirse Ronan'],
+  summerMuted: ['Jennifer Aniston', 'Sarah Jessica Parker', 'Gisele Bundchen'],
+  autumnMuted: ['Drew Barrymore', 'Gigi Hadid', 'Jessica Chastain'],
+  autumnDeep: ['Julia Roberts', 'Eva Mendes', 'Sofia Vergara'],
+  winterBright: ['Anne Hathaway', 'Dua Lipa', 'Lily Collins'],
+  winterDeep: ['Megan Fox', 'Salma Hayek', "Lupita Nyong'o"],
+  winterPale: ['Anya Taylor-Joy', 'Tilda Swinton', 'Dakota Fanning'],
 };
 
 export const personalColorRecommendations = {
