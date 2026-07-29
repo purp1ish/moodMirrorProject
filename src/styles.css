@@ -542,6 +542,12 @@ input[type="file"] {
   grid-column: 1 / -1;
 }
 
+.recommendation-card.recommended,
+.recommendation-card.clothing,
+.recommendation-card.avoid {
+  grid-column: 1 / -1;
+}
+
 .recommendation-card-top {
   display: flex;
   align-items: center;
@@ -590,13 +596,121 @@ input[type="file"] {
   margin-top: 4px;
 }
 
+.product-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.product-list li {
+  display: grid;
+  gap: 3px;
+  padding: 10px;
+  border: 1px solid #eadfd4;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.58);
+}
+
+.product-list li + li {
+  margin-top: 0;
+}
+
+.product-list strong {
+  color: #241d1b;
+  font-size: 0.88rem;
+}
+
+.product-list span {
+  color: #5f534b;
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+
+.product-list em {
+  color: #93654b;
+  font-size: 0.8rem;
+  font-style: normal;
+  font-weight: 760;
+  line-height: 1.35;
+}
+
+.named-swatches {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.named-swatch {
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  border: 1px solid #eadfd4;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.58);
+}
+
+.named-swatch > span {
+  width: 30px;
+  height: 30px;
+  flex: 0 0 auto;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.named-swatch div {
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+
+.named-swatch strong {
+  overflow-wrap: anywhere;
+  color: #2b2522;
+  font-size: 0.82rem;
+  line-height: 1.25;
+}
+
+.named-swatch small {
+  color: #806f62;
+  font-size: 0.72rem;
+  font-weight: 720;
+  line-height: 1.2;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-list span {
+  padding: 8px 11px;
+  border: 1px solid #dccfc3;
+  border-radius: 8px;
+  color: #4b3d35;
+  background: rgba(255, 255, 255, 0.72);
+  font-size: 0.84rem;
+  font-weight: 760;
+}
+
 @media (max-width: 820px) {
   .recommendation-cards {
     grid-template-columns: 1fr;
   }
 
-  .recommendation-card.outfit {
+  .recommendation-card.outfit,
+  .recommendation-card.recommended,
+  .recommendation-card.clothing,
+  .recommendation-card.avoid {
     grid-column: auto;
+  }
+
+  .named-swatches {
+    grid-template-columns: 1fr;
   }
 }
 
